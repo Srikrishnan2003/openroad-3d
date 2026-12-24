@@ -1,0 +1,2 @@
+/usr/bin/ar qc libopenroad_core.a CMakeFiles/openroad_core.dir/engine/core/binary_pack.cpp.o CMakeFiles/openroad_core.dir/engine/audio/audio_synth.cpp.o CMakeFiles/openroad_core.dir/game/openroad/world.cpp.o CMakeFiles/openroad_core.dir/game/openroad/physics.cpp.o CMakeFiles/openroad_core.dir/game/openroad/traffic.cpp.o
+/usr/bin/ranlib libopenroad_core.a

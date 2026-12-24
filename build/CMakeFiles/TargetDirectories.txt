@@ -1,0 +1,6 @@
+/home/antigravity/openroad_racer/build/CMakeFiles/openroad_core.dir
+/home/antigravity/openroad_racer/build/CMakeFiles/openroad_tests.dir
+/home/antigravity/openroad_racer/build/CMakeFiles/openroad_racer.dir
+/home/antigravity/openroad_racer/build/CMakeFiles/test.dir
+/home/antigravity/openroad_racer/build/CMakeFiles/edit_cache.dir
+/home/antigravity/openroad_racer/build/CMakeFiles/rebuild_cache.dir
